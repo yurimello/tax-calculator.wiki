@@ -289,18 +289,6 @@ Deploy a production-ready REST API that accepts file uploads and returns calcula
    - Optimize slow queries/operations
    - Adjust auto-scaling if needed
 
-3. **Cost Optimization**
-   - Review AWS billing monthly
-   - Optimize resource allocation
-   - Remove unused resources
-   - Consider reserved instances for stable load
-
-4. **Backup and Disaster Recovery**
-   - Test backup restoration procedure
-   - Document disaster recovery plan
-   - Keep recovery time objective (RTO) in mind
-   - Regularly review and update DR plan
-
 
 ## Resources
 
